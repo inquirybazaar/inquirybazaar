@@ -7,8 +7,56 @@ alternates: {
 },
   };
 
+  const termsSchema = {
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebPage",
+      "@id": "https://inquirybazaar.com/terms-conditions/#webpage",
+      url: "https://inquirybazaar.com/terms-conditions/",
+      name: "Terms & Conditions of Platform Use | Inquiry Bazaar",
+      description:
+        "Read the Terms and Conditions of Inquiry Bazaar covering user eligibility, business listings, content rules, liability, account termination and disputes.",
+      isPartOf: {
+        "@id": "https://inquirybazaar.com/#website",
+      },
+      about: {
+        "@id": "https://inquirybazaar.com/#organization",
+      },
+      inLanguage: "en-IN",
+      breadcrumb: {
+        "@id": "https://inquirybazaar.com/terms-conditions/#breadcrumb",
+      },
+    },
+    {
+      "@type": "BreadcrumbList",
+      "@id": "https://inquirybazaar.com/terms-conditions/#breadcrumb",
+      itemListElement: [
+        {
+          "@type": "ListItem",
+          position: 1,
+          name: "Home",
+          item: "https://inquirybazaar.com/",
+        },
+        {
+          "@type": "ListItem",
+          position: 2,
+          name: "Terms & Conditions",
+          item: "https://inquirybazaar.com/terms-conditions/",
+        },
+      ],
+    },
+  ],
+};
+
 export default function TermsConditions() {
   return (
+    <> <script
+  type="application/ld+json"
+  dangerouslySetInnerHTML={{
+    __html: JSON.stringify(termsSchema).replace(/</g, "\\u003c"),
+  }}
+/>
     <div className="bg-gray-50 py-10 px-4 md:px-10 mt-10 md:mt-30">
       <div className="max-w-5xl mx-auto bg-white shadow rounded-lg p-6 md:p-10 space-y-6">
 
@@ -290,5 +338,6 @@ export default function TermsConditions() {
 
       </div>
     </div>
+    </>
   );
 }

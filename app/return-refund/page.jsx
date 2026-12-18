@@ -2,10 +2,62 @@ export const metadata = {
   title: "Return, Refund & Cancellation Policy | Inquiry Bazaar",
   description:
     "Learn how returns, refunds, replacements and cancellations work on Inquiry Bazaar. These are agreed between buyer and seller, so check terms before ordering.",
+alternates: {
+    canonical: "https://inquirybazaar.com/return-refund",
+  },
+  };
+
+const returnRefundSchema = {
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebPage",
+      "@id": "https://inquirybazaar.com/return-refund/#webpage",
+      "url": "https://inquirybazaar.com/return-refund/",
+      "name": "Return, Refund & Cancellation Policy | Inquiry Bazaar",
+      "description":
+        "Learn how returns, refunds, replacements and cancellations work on Inquiry Bazaar. These are agreed between buyer and seller, so check terms before ordering.",
+      "isPartOf": {
+        "@id": "https://inquirybazaar.com/#website"
+      },
+      "about": {
+        "@id": "https://inquirybazaar.com/#organization"
+      },
+      "inLanguage": "en-IN",
+      "breadcrumb": {
+        "@id": "https://inquirybazaar.com/return-refund/#breadcrumb"
+      }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "@id": "https://inquirybazaar.com/return-refund/#breadcrumb",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://inquirybazaar.com/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Return & Refund Policy",
+          "item": "https://inquirybazaar.com/return-refund/"
+        }
+      ]
+    }
+  ]
 };
 
 export default function ReturnCancellationPolicy() {
   return (
+    <> 
+    <script
+  type="application/ld+json"
+  dangerouslySetInnerHTML={{
+    __html: JSON.stringify(returnRefundSchema).replace(/</g, "\\u003c"),
+  }}
+/>
     <section className="bg-gradient-to-b from-[#f8fafc] to-white mt-4 md:mt-20 py-16 md:py-24">
       <div className="mx-auto max-w-5xl px-5">
         {/* Header */}
@@ -191,5 +243,7 @@ export default function ReturnCancellationPolicy() {
         </div>
       </div>
     </section>
+
+    </>
   );
 }

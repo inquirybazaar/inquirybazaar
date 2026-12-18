@@ -8,8 +8,59 @@ alternates: {
 },
   };
 
+  const shippingSchema = {
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebPage",
+      "@id": "https://inquirybazaar.com/shipping-policy/#webpage",
+      url: "https://inquirybazaar.com/shipping-policy/",
+      name: "Shipping & Delivery Policy for Buyers | Inquiry Bazaar",
+      description:
+        "Check the Inquiry Bazaar Shipping Policy. Sellers manage delivery timelines, shipping charges and logistics, so confirm all details with them before ordering.",
+      isPartOf: {
+        "@id": "https://inquirybazaar.com/#website",
+      },
+      about: {
+        "@id": "https://inquirybazaar.com/#organization",
+      },
+      inLanguage: "en-IN",
+      breadcrumb: {
+        "@id": "https://inquirybazaar.com/shipping-policy/#breadcrumb",
+      },
+    },
+    {
+      "@type": "BreadcrumbList",
+      "@id": "https://inquirybazaar.com/shipping-policy/#breadcrumb",
+      itemListElement: [
+        {
+          "@type": "ListItem",
+          position: 1,
+          name: "Home",
+          item: "https://inquirybazaar.com/",
+        },
+        {
+          "@type": "ListItem",
+          position: 2,
+          name: "Shipping Policy",
+          item: "https://inquirybazaar.com/shipping-policy/",
+        },
+      ],
+    },
+  ],
+};
+
 export default function ShippingDeliveryPolicy() {
   return (
+
+    <>
+    <script
+  type="application/ld+json"
+  dangerouslySetInnerHTML={{
+    __html: JSON.stringify(shippingSchema).replace(/</g, "\\u003c"),
+  }}
+/>
+  
     <section className="bg-gradient-to-b from-[#f8fafc] to-white py-16 mt-4 md:mt-20 md:py-24">
       <div className="mx-auto max-w-5xl px-5">
         {/* Header */}
@@ -149,5 +200,6 @@ export default function ShippingDeliveryPolicy() {
         </div>
       </div>
     </section>
+      </>
   );
 }
