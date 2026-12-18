@@ -1,7 +1,120 @@
-"use client";
+
+
+export const metadata = {
+  title: "Privacy Policy: How We Protect Your Data | Inquiry Bazaar",
+  description:
+    "Read the Inquiry Bazaar Privacy Policy to know how we collect, use, share and protect your personal and business data, use cookies and handle your requests.",
+alternates: {
+  canonical: "https://inquirybazaar.com/privacy-policy",
+},
+  };
+
+ const schema = {
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "https://inquirybazaar.com/#organization",
+      name: "Inquiry Bazaar",
+      alternateName: "Inquiry Bazaar Pvt Ltd",
+      url: "https://inquirybazaar.com/",
+      logo: {
+        "@type": "ImageObject",
+        url: "https://inquirybazaar.com/logocheck.png",
+      },
+      image: "https://inquirybazaar.com/logocheck.png",
+      description:
+        "Inquiry Bazaar is an industrial B2B marketplace in India connecting manufacturers, suppliers, wholesalers and buyers.",
+      telephone: "+91 7303486777",
+      email: "care@inquirybazaar.com",
+      address: {
+        "@type": "PostalAddress",
+        streetAddress:
+          "Office No. 605-606, 6th Floor, Best Business Park, Netaji Subhash Place",
+        addressLocality: "Delhi",
+        addressRegion: "Delhi",
+        postalCode: "110034",
+        addressCountry: "IN",
+      },
+      sameAs: [
+        "https://www.facebook.com/people/Inquiry-Bazaar/61562989183794/",
+        "https://www.instagram.com/inquirybazaar/",
+        "https://www.linkedin.com/company/inquiry-bazaar/",
+        "https://www.youtube.com/@inquirybazaar",
+      ],
+      contactPoint: {
+        "@type": "ContactPoint",
+        telephone: "+91 7303486777",
+        email: "care@inquirybazaar.com",
+        contactType: "customer support",
+        availableLanguage: ["English", "Hindi"],
+      },
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://inquirybazaar.com/#website",
+      url: "https://inquirybazaar.com/",
+      name: "Inquiry Bazaar",
+      alternateName: "Inquiry Bazaar B2B Marketplace",
+      inLanguage: "en-IN",
+      publisher: {
+        "@id": "https://inquirybazaar.com/#organization",
+      },
+    },
+    {
+      "@type": "WebPage",
+      "@id": "https://inquirybazaar.com/privacy-policy/#webpage",
+      url: "https://inquirybazaar.com/privacy-policy/",
+      name: "Privacy Policy: How We Protect Your Data | Inquiry Bazaar",
+      description:
+        "Read the Inquiry Bazaar Privacy Policy to know how we collect, use, share and protect your personal and business data, use cookies and handle your requests.",
+      isPartOf: {
+        "@id": "https://inquirybazaar.com/#website",
+      },
+      about: {
+        "@id": "https://inquirybazaar.com/#organization",
+      },
+      inLanguage: "en-IN",
+      breadcrumb: {
+        "@id": "https://inquirybazaar.com/privacy-policy/#breadcrumb",
+      },
+    },
+    {
+      "@type": "BreadcrumbList",
+      "@id": "https://inquirybazaar.com/privacy-policy/#breadcrumb",
+      itemListElement: [
+        {
+          "@type": "ListItem",
+          position: 1,
+          name: "Home",
+          item: "https://inquirybazaar.com/",
+        },
+        {
+          "@type": "ListItem",
+          position: 2,
+          name: "Privacy Policy",
+          item: "https://inquirybazaar.com/privacy-policy/",
+        },
+      ],
+    },
+  ],
+}; 
+  
 
 export default function PrivacyPolicy() {
+ 
+  
   return (
+    <>
+  <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{
+          __html: JSON.stringify(schema).replace(/</g, "\\u003c"),
+        }}
+      />
+
+
+
     <div className="bg-gray-50 py-10 px-4 md:px-10 mt-10 md:mt-30">
       <div className="max-w-5xl mx-auto bg-white shadow rounded-lg p-6 md:p-10 space-y-6">
 
@@ -215,5 +328,6 @@ export default function PrivacyPolicy() {
 
       </div>
     </div>
+    </>
   );
 }

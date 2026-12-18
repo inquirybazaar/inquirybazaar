@@ -97,9 +97,9 @@ const handleSubmit = async (e) => {
 >
 
   <div className="relative z-10 flex h-full flex-col items-center mt-10 md:mt-20 justify-center text-center px-4">
-    <h2 className="text-4xl md:text-6xl font-bold text-black">
+    <h1 className="text-4xl md:text-6xl font-bold text-black">
       Contact Us
-    </h2>
+    </h1>
 
     <p className="mt-4 max-w-2xl text-black text-lg md:text-xl">
       We're here to help. Reach out to us for any questions,

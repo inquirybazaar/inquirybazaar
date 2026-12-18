@@ -1,3 +1,9 @@
+export const metadata = {
+  title: "Return, Refund & Cancellation Policy | Inquiry Bazaar",
+  description:
+    "Learn how returns, refunds, replacements and cancellations work on Inquiry Bazaar. These are agreed between buyer and seller, so check terms before ordering.",
+};
+
 export default function ReturnCancellationPolicy() {
   return (
     <section className="bg-gradient-to-b from-[#f8fafc] to-white mt-4 md:mt-20 py-16 md:py-24">

@@ -1,4 +1,11 @@
-"use client";
+export const metadata = {
+  title: "Terms & Conditions of Platform Use | Inquiry Bazaar",
+  description:
+    "Read the Terms and Conditions of Inquiry Bazaar covering user eligibility, business listings, content rules, liability, account termination and disputes.",
+alternates: {
+  canonical: "https://inquirybazaar.com/terms-conditions",
+},
+  };
 
 export default function TermsConditions() {
   return (

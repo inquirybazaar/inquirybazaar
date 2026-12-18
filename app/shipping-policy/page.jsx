@@ -1,3 +1,13 @@
+
+export const metadata = {
+  title: "Shipping & Delivery Policy for Buyers | Inquiry Bazaar",
+  description:
+    "Check the Inquiry Bazaar Shipping Policy. Sellers manage delivery timelines, shipping charges and logistics, so confirm all details with them before ordering.",
+alternates: {
+  canonical: "https://inquirybazaar.com/shipping-policy",
+},
+  };
+
 export default function ShippingDeliveryPolicy() {
   return (
     <section className="bg-gradient-to-b from-[#f8fafc] to-white py-16 mt-4 md:mt-20 md:py-24">

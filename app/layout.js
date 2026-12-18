@@ -8,6 +8,9 @@ import ToastProvider from "@/components/ToastProvider";
 import Stickyfooter from "@/components/Stickyfooter";
 import InquiryChat from "@/components/InquiryChat";
 
+
+
+
 const poppins = Poppins({
   subsets: ["latin"],
   weight: ["300", "400", "500", "600", "700"],
@@ -25,8 +28,12 @@ export const metadata = {
     apple: "/favicon.ico",
   },
 
+
   verification: {
     google: "6bbu4UfJBXU6bw_utiN0GWbpnttBceKaSZe77oyWJME",
+  },
+    alternates: {
+    canonical: "https://inquirybazaar.com",
   },
 };
 
