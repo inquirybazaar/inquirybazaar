@@ -39,10 +39,22 @@ const data2 = [
 ];
 
 
+const dimage = [
+  {
+    image: "/flxfi3ycjnj5tyoaivmc.webp"
+  },
+
+    {
+    image: "/zss7jnmd0x8tdbg8ftd3.webp"
+  },
+
+
+]
+
 
 const mobileBanners = [
   {
-    image: "/mob1.jpeg",
+    image: "/mob1.webp",
 
 
     buttons: [
@@ -58,7 +70,7 @@ const mobileBanners = [
   },
 
   {
-    image: "/mob2.jpeg",
+    image: "/mob2.webp",
 
   buttons: [
       {
@@ -78,7 +90,7 @@ const mobileBanners = [
   },
 
   {
-    image: "/mob3.jpeg",
+    image: "/mob3.webp",
 
 
     buttons: [
@@ -110,43 +122,27 @@ const mobileBanners = [
 
      
 <div className="hidden md:block">
- {/* SLIDER */}
-        {data?.banners?.length && (
-          <Swiper
-            modules={[Autoplay, Pagination]}
-            autoplay={{ delay: 10000 }}
-            pagination={{ clickable: true }}
-            loop
-          >
-            {data.banners.map((b, i) => (
-              <SwiperSlide key={i}>
-                <div className="relative rounded-sm overflow-hidden">
-
-              <picture>
-
-
-  {/* Desktop Image */}
-  <img
-    src={b.image}
-    alt="B2B Marketplace"
-    className="w-full h-auto object-cover"
-  />
-</picture>
-
-                  <div className="absolute top-4 sm:top-6 md:top-10 left-4 sm:left-6 md:left-10 text-white max-w-[90%]">
-                    <p className="text-xs sm:text-sm md:text-lg">{b.subtitle}</p>
-                    <h2 className="text-sm sm:text-xl md:text-3xl font-bold leading-tight">
-                      {b.title}
-                    </h2>
-                  </div>
-
-                </div>
-              </SwiperSlide>
-            ))}
-          </Swiper>
-        )}
-
-
+  {/* SLIDER */}
+  {dimage.length > 0 && (
+    <Swiper
+      modules={[Autoplay, Pagination]}
+      autoplay={{ delay: 10000 }}
+      pagination={{ clickable: true }}
+      loop
+    >
+      {dimage.map((b, i) => (
+        <SwiperSlide key={i}>
+          <div className="relative rounded-sm overflow-hidden">
+            <img
+              src={b.image}
+              alt={`B2B Marketplace`}
+              className="w-full h-auto object-cover"
+            />
+          </div>
+        </SwiperSlide>
+      ))}
+    </Swiper>
+  )}
 </div>
        
 

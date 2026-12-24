@@ -51,7 +51,7 @@ const testimonials = [
   },
   {
     name: "Eutair ",
-    photo: "/client9logo.png",
+    photo: "/client9logo.webp",
     message:
       "InquiryBazaar ki targeted lead generation ki wajah se hume air compressor aur compressed air solutions ke liye high-quality business inquiries milti hain.",
   },
@@ -69,7 +69,7 @@ const testimonials = [
   },
   {
     name: "NewTech",
-    photo: "/client15logo.png",
+    photo: "/client15logo.webp",
     message:
       "InquiryBazaar ne hume naye corporate clients tak pahunchne ka ek effective platform diya hai. Inquiry quality achhi hai aur business opportunities bhi lagatar mil rahi hain.",
   },

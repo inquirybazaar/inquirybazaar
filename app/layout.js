@@ -21,6 +21,21 @@ export const metadata = {
   title: "Hybrid B2B Marketplace in India | Inquiry Bazaar",
   description:
     "Inquiry Bazaar is the Smartest B2B Marketplace, combining marketplace and performance marketing to deliver high-intent business inquiries and real growth.",
+  openGraph: {
+    title: "Hybrid B2B Marketplace in India | Inquiry Bazaar",
+    description:
+      "Inquiry Bazaar is the Smartest B2B Marketplace, combining marketplace and performance marketing to deliver high-intent business inquiries and real growth.",
+    url: "https://inquirybazaar.com",
+    siteName: "Inquiry Bazaar",
+    images: [
+      {
+        url: "https://inquirybazaar.com/logoo.png",
+        alt: "Inquiry Bazaar",
+      },
+    ],
+    locale: "en_IN",
+    type: "website",
+  },
 
   icons: {
     icon: "/favicon.ico",
