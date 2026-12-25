@@ -125,6 +125,7 @@ export default function Navbar() {
   return (
     <>
       <header className="w-full fixed top-0 z-[9999] font-sans overflow-visible">
+        <h1 className="hidden">B2B Marketplace</h1>
         <div className="w-full bg-[#183B63] hidden md:block text-white">
           <div className="mx-auto flex w-full px-4 xl:px-15  flex-col items-center justify-between gap-3 py-2 text-sm md:flex-row md:gap-0">
             {/* Left Section */}
@@ -422,12 +423,12 @@ export default function Navbar() {
                   value={searchQuery}
                   onChange={(e) => setSearchQuery(e.target.value)}
                   onFocus={() => setShowResults(true)}
-                  placeholder="Search products, suppliers, categories..."
+                  placeholder="B2B Marketplace"
                   className="w-full h-[50px] border-2 border-[#ec771c] px-4 text-[14px] rounded-l-md outline-none bg-[#FAFAF8]"
                 />
 
                 {showResults && (
-                  <div className="absolute top-[55px] left-0 w-full bg-white border shadow-xl rounded-lg max-h-[450px] overflow-y-auto z-[99999]">
+                  <div className="absolute top-[55px] left-0 w-full bg-white border border-gray-300 shadow-xl rounded-lg max-h-[450px] overflow-y-auto z-[99999]">
                     {loading ? (
                       <div className="p-4 text-center">Searching...</div>
                     ) : searchResults?.length > 0 ? (
@@ -435,7 +436,7 @@ export default function Navbar() {
                         <Link
                           key={index}
                           href={`https://dir.inquirybazaar.com/search/${item.slug}`}
-                          className="block px-4 py-3 border-b hover:bg-orange-50"
+                          className="block px-4 py-3 border-b border-gray-300 hover:bg-orange-50"
                           onClick={() => {
                             saveRecentSearch(item);
                             setShowResults(false);
